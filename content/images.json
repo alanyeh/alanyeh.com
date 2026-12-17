@@ -1,0 +1,362 @@
+{
+  "favicon": [
+    "png",
+    32,
+    32
+  ],
+  "touch": [
+    "png",
+    256,
+    256
+  ],
+  "alan": [
+    "webp",
+    880,
+    1100
+  ],
+  "linkedin": [
+    "webp",
+    1200,
+    841
+  ],
+  "material-bank": [
+    "webp",
+    1176,
+    824
+  ],
+  "facebook": [
+    "webp",
+    1199,
+    840
+  ],
+  "giving-tuesday": [
+    "webp",
+    865,
+    617
+  ],
+  "comehome": [
+    "webp",
+    1176,
+    824
+  ],
+  "apple": [
+    "webp",
+    1176,
+    824
+  ],
+  "linkedin-icon": [
+    "webp",
+    64,
+    64
+  ],
+  "apple-logo": [
+    "webp",
+    1263,
+    1500
+  ],
+  "education": [
+    "webp",
+    1877,
+    1083
+  ],
+  "imac-pro": [
+    "webp",
+    2100,
+    1136
+  ],
+  "hermes": [
+    "webp",
+    1361,
+    772
+  ],
+  "ipod": [
+    "webp",
+    2100,
+    1108
+  ],
+  "meta": [
+    "webp",
+    1600,
+    900
+  ],
+  "browser-preview": [
+    "gif",
+    640,
+    1384
+  ],
+  "frame": [
+    "webp",
+    457,
+    911
+  ],
+  "browser-old": [
+    "webp",
+    1548,
+    1346
+  ],
+  "browser-flow": [
+    "webp",
+    1655,
+    884
+  ],
+  "device": [
+    "webp",
+    440,
+    867
+  ],
+  "scroll": [
+    "gif",
+    256,
+    555
+  ],
+  "product": [
+    "webp",
+    750,
+    1624
+  ],
+  "details": [
+    "webp",
+    750,
+    1624
+  ],
+  "store": [
+    "webp",
+    750,
+    122
+  ],
+  "reviews": [
+    "webp",
+    750,
+    122
+  ],
+  "minimal": [
+    "webp",
+    750,
+    88
+  ],
+  "comehome-logo": [
+    "webp",
+    752,
+    107
+  ],
+  "home-preview": [
+    "gif",
+    320,
+    692
+  ],
+  "survey": [
+    "webp",
+    1192,
+    602
+  ],
+  "wireframes": [
+    "webp",
+    1672,
+    1700
+  ],
+  "iterations": [
+    "webp",
+    778,
+    1056
+  ],
+  "leona": [
+    "svg",
+    532,
+    532
+  ],
+  "amber": [
+    "svg",
+    532,
+    532
+  ],
+  "denzel": [
+    "svg",
+    532,
+    532
+  ],
+  "preview": [
+    "webp",
+    375,
+    665
+  ],
+  "verify": [
+    "webp",
+    373,
+    663
+  ],
+  "final": [
+    "webp",
+    2100,
+    3966
+  ],
+  "donate-preview": [
+    "gif",
+    500,
+    1109
+  ],
+  "donate-frame": [
+    "webp",
+    347,
+    750
+  ],
+  "campaign": [
+    "webp",
+    2100,
+    1350
+  ],
+  "nonprofit": [
+    "webp",
+    1440,
+    1485
+  ],
+  "campaign-entry": [
+    "webp",
+    720,
+    1440
+  ],
+  "monthly": [
+    "webp",
+    720,
+    1444
+  ],
+  "entry": [
+    "webp",
+    720,
+    1440
+  ],
+  "checkout": [
+    "webp",
+    750,
+    2062
+  ],
+  "confirmation": [
+    "webp",
+    750,
+    1530
+  ],
+  "material-logo": [
+    "webp",
+    572,
+    155
+  ],
+  "registration": [
+    "webp",
+    2100,
+    1313
+  ],
+  "registration-old": [
+    "webp",
+    2100,
+    419
+  ],
+  "workshop": [
+    "webp",
+    2100,
+    1575
+  ],
+  "before": [
+    "webp",
+    1440,
+    900
+  ],
+  "after": [
+    "webp",
+    1440,
+    900
+  ],
+  "art-1": [
+    "webp",
+    960,
+    1200
+  ],
+  "art-2": [
+    "webp",
+    960,
+    1200
+  ],
+  "art-3": [
+    "webp",
+    960,
+    1200
+  ],
+  "art-4": [
+    "webp",
+    960,
+    1200
+  ],
+  "art-5": [
+    "webp",
+    960,
+    1200
+  ],
+  "art-6": [
+    "webp",
+    960,
+    1200
+  ],
+  "leica-1": [
+    "webp",
+    1080,
+    1616
+  ],
+  "leica-2": [
+    "webp",
+    900,
+    600
+  ],
+  "leica-3": [
+    "webp",
+    1367,
+    2048
+  ],
+  "leica-4": [
+    "webp",
+    900,
+    600
+  ],
+  "leica-5": [
+    "webp",
+    768,
+    1024
+  ],
+  "leica-6": [
+    "webp",
+    998,
+    665
+  ],
+  "leica-7": [
+    "webp",
+    1080,
+    1350
+  ],
+  "leica-8": [
+    "webp",
+    900,
+    600
+  ],
+  "leica-9": [
+    "webp",
+    1500,
+    1000
+  ],
+  "leica-10": [
+    "webp",
+    900,
+    600
+  ],
+  "leica-11": [
+    "webp",
+    1080,
+    1616
+  ],
+  "leica-12": [
+    "webp",
+    900,
+    600
+  ],
+  "leica-13": [
+    "webp",
+    1536,
+    2048
+  ]
+}

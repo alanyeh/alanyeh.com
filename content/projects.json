@@ -1,0 +1,8 @@
+[
+  {"name":"LinkedIn Premium", "cover":"linkedin", "link":"linkedinDeck"},
+  {"name":"Material Bank / Registration & Vetting", "cover":"material-bank", "slug":"material-bank", "next":"Facebook Web Viewer", "deck":"materialDeck"},
+  {"name":"Facebook Ads Privacy & Responsibility / In-App Browser 2021", "cover":"facebook", "slug":"facebook", "next":"Facebook Donations"},
+  {"name":"Facebook Social Impact / Donation Experiences 2022", "cover":"giving-tuesday", "slug":"facebook-giving-tuesday", "next":"Comehome"},
+  {"name":"HouseCanary / Comehome.com 2019", "cover":"comehome", "slug":"comehome", "next":"Apple"},
+  {"name":"Apple / Web Developer Apple.com 2017", "cover":"apple", "slug":"apple"}
+]

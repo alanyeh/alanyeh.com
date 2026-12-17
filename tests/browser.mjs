@@ -1,0 +1,52 @@
+import { chromium } from 'playwright-core';
+import { mkdirSync, readFileSync } from 'node:fs';
+import assert from 'node:assert/strict';
+
+const projects = JSON.parse(readFileSync('content/projects.json'));
+const root = 'http://127.0.0.1:8159/';
+const routes = ['', 'photography', ...projects.map(p => p.slug).filter(Boolean)];
+const browser = await chromium.launch({channel:'chrome'});
+const errors = [];
+mkdirSync('screenshots', {recursive:true});
+try {
+  for (const width of [1366,390]) {
+    const page = await browser.newPage({viewport:{width,height:880}});
+    page.on('pageerror', error => errors.push(error.message));
+    page.on('response', response => {
+      if (response.status() >= 400) errors.push(response.url());
+    });
+    await page.route('**/*', route => route.request().url().startsWith(root)
+      ? route.continue() : route.fulfill({contentType:'text/html', body:''}));
+    for (const slug of routes) {
+      await page.goto(root + (slug ? slug + '/' : ''));
+      await page.evaluate(async () => {
+        await document.fonts.ready;
+        await Promise.all([...document.images].filter(img => img.hasAttribute('src')).map(img => {
+          img.loading = 'eager';
+          return img.decode();
+        }));
+      });
+      const label = (slug || 'home') + '-' + width;
+      await page.screenshot({path:'screenshots/' + label + '.png'});
+      assert.equal(await page.locator('h1').count(),1,label);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth),width,label);
+      const paths = await page.locator('a').evaluateAll(anchors => anchors
+        .filter(a => a.origin === location.origin)
+        .map(a => a.pathname.split('/').filter(Boolean).join('/')));
+      for (const path of paths) assert.ok(routes.includes(path),path);
+      if (slug === 'photography') {
+        await page.locator('.zoom').first().click();
+        await page.waitForSelector('dialog[open]', {timeout:3000});
+        await page.keyboard.press('Escape');
+        assert.equal(await page.locator('dialog').isVisible(),false);
+      }
+      console.log('Passed',label);
+    }
+    await page.goto(root + 'facebook-giving-tueday/');
+    await page.waitForURL('**/facebook-giving-tuesday/', {timeout:5000});
+    await page.close();
+  }
+  assert.deepEqual(errors,[]);
+} finally {
+  await browser.close();
+}
