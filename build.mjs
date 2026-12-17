@@ -67,7 +67,7 @@ function build(slug, title, layout, project) {
   <nav class="top" aria-label="Main">
     <a href="${base}">ALAN YEH</a>
     <a href="${escape(links.deck)}">Portfolio Deck</a>
-    <a href="${base}photography/"${slug==='photography'?' aria-current="page"':''}>Who this?</a>
+    <a href="${base}photography/"${slug==='photography'?' aria-current="page"':''}>About me</a>
     <a href="${links.linkedin}">LinkedIn</a>
   </nav>
   <main class="${layout}">
