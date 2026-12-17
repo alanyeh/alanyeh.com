@@ -40,6 +40,11 @@ try {
         const events = demo.locator('[data-card="events"]');
         await click('Events');
         assert.ok(await events.isVisible());
+        const company = demo.getByRole('combobox');
+        assert.match(await events.innerText(), /Oct 16/);
+        await company.selectOption('harbor');
+        assert.match(await events.innerText(), /Oct 09/);
+        assert.equal(await demo.locator('#demo-view').innerText(), 'Events');
         await click('Summary');
         assert.ok(!await events.isVisible());
         await click('Edit summary');
@@ -54,7 +59,17 @@ try {
         assert.ok(await demo.locator('[data-card="financials"]').isVisible());
         await click('Summary');
         assert.ok(await events.isVisible());
+        await company.selectOption('northline');
+        assert.match(await events.innerText(), /Oct 16/);
         await demo.screenshot({path:'screenshots/demo-' + width + '.png'});
+        await click('Reset example');
+        assert.ok(!await events.isVisible());
+        assert.equal(await demo.locator('#demo-cards').innerText(), 'Price history, News');
+      }
+      if (!slug) {
+        const logo = page.locator('.projects a:first-child img');
+        assert.ok((await logo.getAttribute('src')).endsWith('bloomberg-logo.png'));
+        await page.locator('.projects').first().screenshot({path:'screenshots/work-' + width + '.png'});
       }
       if (slug === 'photography') {
         await page.locator('.zoom').first().click();
