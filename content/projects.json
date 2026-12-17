@@ -1,4 +1,5 @@
 [
+  {"name":"Bloomberg / Mobile Company Overviews (2025)", "cover":"bloomberg", "slug":"bloomberg", "next":"Material Bank", "deck":false},
   {"name":"LinkedIn Premium", "cover":"linkedin", "link":"linkedinDeck"},
   {"name":"Material Bank / Registration & Vetting", "cover":"material-bank", "slug":"material-bank", "next":"Facebook Web Viewer", "deck":"materialDeck"},
   {"name":"Facebook Ads Privacy & Responsibility / In-App Browser (2021)", "cover":"facebook", "slug":"facebook", "next":"Facebook Donations"},

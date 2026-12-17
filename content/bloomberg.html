@@ -1,0 +1,84 @@
+<header class="case-head overview-head">
+  <div>
+    <div class="bloomberg-name">Bloomberg</div>
+    <h1>What belongs on a company’s first screen?</h1>
+    <p>Someone checking a stock between meetings might have ten seconds to see what changed. An analyst preparing for an earnings call might want to dig into the same company’s financials.</p>
+    <p>As part of Bloomberg’s mobile design team, I worked on a company overview that could support both tasks.</p>
+    <p>Mobile UX and visual design · 2025<br>Interaction design and prototyping</p>
+    <a href="#demo">Try the interactive example ↓</a>
+  </div>
+  {{image bloomberg | Illustration of a mobile company summary with tabs and a price chart}}
+</header>
+<section>
+  <h2>One company, two ways to explore it</h2>
+  <p>We gave the first tab a specific job. Summary would show the information someone wanted to check at a glance. The other tabs would take them deeper into a topic, such as news, financials, or events. The company stayed in view as they moved between tabs.</p>
+  <p>That left a harder question. If you want to see upcoming earnings every time you open a company, how do you put that information on Summary without changing the rest of the page?</p>
+</section>
+<section class="overview-demo" id="demo" aria-labelledby="demo-title">
+  <div class="demo-copy">
+    <h2 id="demo-title">Make the summary yours</h2>
+    <p>Open <strong>Events</strong> to check the next earnings date. Then go back to <strong>Summary</strong>, choose <strong>Edit summary</strong>, and add the events card.</p>
+    <p>Now remove a card from Summary and revisit its tab. The full view is still there.</p>
+    <p class="demo-note">I rebuilt this example for my portfolio using a fictional company and sample data. Changes last until you reload the page.</p>
+  </div>
+  <div class="market" aria-label="Interactive company overview" role="group">
+    <div class="market-symbol">NTH US Equity</div>
+    <div class="market-nav" role="group" aria-label="Company views">
+      <button aria-pressed="true" data-view="summary">Summary</button>
+      <button aria-pressed="false" data-view="news">News</button>
+      <button aria-pressed="false" data-view="financials">Financials</button>
+      <button aria-pressed="false" data-view="events">Events</button>
+    </div>
+    <div class="market-quote">Northline Co.<div>131.78 <span>+1.24 &nbsp; +0.95%</span></div></div>
+    <div class="market-body">
+      <button class="edit-summary" hidden>Edit summary</button>
+      <div class="market-cards">
+        <div class="market-card" data-card="price">
+          <b>Price history</b>
+          <svg viewBox="0 0 300 92" role="img" aria-label="Illustrative share price rising over the past month">
+            <path d="M0 15H300M0 40H300M0 65H300" stroke="#454545"/>
+            <path fill="#094896" stroke="#bad6ff" stroke-width="1.6" d="M0 92V70L8 59 16 64 23 54 30 72 40 60 50 64 59 48 63 53 72 36 80 43 88 35 96 39 100 61 108 55 119 58 125 45 137 51 149 38 160 42 170 21 176 28 185 22 194 35 202 25 213 19 222 14 230 35 241 42 250 31 260 36 269 19 278 21 286 11 294 15 300 5V92"/>
+          </svg>
+          <div class="market-line muted"><span>1 month ago</span>Today</div>
+        </div>
+        <div class="market-card" data-card="news">
+          <b>News</b>
+          <div class="market-line">Northline opens a new distribution center</div>
+          <div class="market-line detail">Company announces autumn product lineup</div>
+          <div class="market-line detail">Northline names new operations chief</div>
+        </div>
+        <div class="market-card" data-card="financials" hidden>
+          <b>Financials</b>
+          <div class="market-line">Quarterly revenue <span>$3.4B</span></div>
+          <div class="market-line">Net income <span>$612M</span></div>
+          <div class="market-line detail">Operating margin <span>24%</span></div>
+          <div class="market-line detail">Earnings per share <span>$1.83</span></div>
+        </div>
+        <div class="market-card" data-card="events" hidden>
+          <b>Upcoming events</b>
+          <div class="market-line">Quarterly earnings <span>Oct 16</span></div>
+          <div class="market-line detail">Investor day <span>Nov 12</span></div>
+          <div class="market-line detail">Annual meeting <span>Dec 09</span></div>
+        </div>
+      </div>
+      <div class="market-empty" hidden>Choose Edit summary to add a card.</div>
+      <div class="market-status" aria-live="polite"></div>
+      <noscript>Enable JavaScript to switch tabs and edit this summary.</noscript>
+    </div>
+  </div>
+</section>
+<section>
+  <h2>Testing the difference between a tab and a card</h2>
+  <p>We moved from Figma screens to an interactive prototype so people could actually change their overview. In research sessions, switching tabs came naturally. Editing the page was harder. A plus sign could mean “add another tab” or “add something to this tab.”</p>
+  <p>Between rounds of testing, we made the editing controls easier to find, enlarged the area people could grab to reorder items, and added feedback after a change.</p>
+</section>
+<section>
+  <h2>Show the card before asking someone to add it</h2>
+  <p>A list of names made people guess what they’d get. Would an events card show the next earnings date or a whole calendar? A preview answered that question before anyone had to add the card and take it back out.</p>
+  <p>People preferred the previews, but some missed the control that revealed them. That’s why the example above puts the preview directly beside the choice to include it.</p>
+</section>
+<section>
+  <h2>What I took away</h2>
+  <p>Changing companies exposed a trade-off we couldn’t solve with a single default. Someone comparing earnings dates wanted to stay on Events. Someone starting fresh with a new company expected to land on Summary.</p>
+  <p>My takeaway was to make two things unmistakable on every screen. Which company am I looking at? Which part of the overview am I changing?</p>
+</section>

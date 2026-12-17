@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="surface" x2=".8" y2="1">
+      <stop stop-color="#ffc365"/><stop offset="1" stop-color="#ff971d"/>
+    </linearGradient>
+    <linearGradient id="chart" x2="0" y2="1">
+      <stop stop-color="#2370eb"/><stop offset="1" stop-color="#08347d"/>
+    </linearGradient>
+    <path id="line" d="M0 176V148L15 120 25 122 32 114 41 132 61 127 70 90 77 96 86 79 95 74 102 83 118 76 133 115 141 99 150 105 158 84 165 93 178 79 190 85 204 49 220 59 234 46 246 54 258 46 269 70 277 63 281 74 296 60 305 69 312 58 320 88 332 96 348 69 359 70 375 37 384 45 405 32 414 43 426 16 435 25 448 8V176"/>
+  </defs>
+  <path fill="url(#surface)" d="M0 0H1200V840H0Z"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="55" y="440" font-size="94" font-weight="bold" letter-spacing="-6">Bloomberg</text>
+    <g transform="translate(586 86) rotate(-6 268 420)">
+      <rect x="-8" y="-5" width="552" height="1110" rx="89" fill="#545454"/>
+      <rect width="536" height="1100" rx="83"/>
+      <rect x="14" y="14" width="508" height="1072" rx="71" fill="#161616"/>
+      <rect x="190" y="28" width="156" height="43" rx="23"/>
+      <g fill="white" font-size="20">
+        <text x="74" y="60" font-weight="bold">9:41</text>
+        <path d="M392 58h5v-6h-5zm9 0h5V47h-5zm9 0h5V42h-5zm9 0h5V37h-5z"/>
+        <rect x="436" y="41" width="31" height="15" rx="4"/>
+        <rect x="34" y="99" width="468" height="56" rx="14" fill="#363636"/>
+        <text x="60" y="134" font-size="23">NTH US Equity</text>
+        <text x="52" y="205" fill="#ffab37">Summary</text>
+        <text x="194" y="205">News</text><text x="302" y="205">Financials</text><text x="435" y="205">Events</text>
+        <path d="M34 223H159" stroke="#ffab37" stroke-width="4"/>
+        <text x="44" y="294" font-size="31" font-weight="bold">Northline Co.</text>
+        <text x="44" y="360" font-size="52">131.78</text>
+        <text x="234" y="358" font-size="28" fill="#50e793">+1.24   +0.95%</text>
+        <text x="44" y="427" fill="#ffab37" font-weight="bold">Price history</text>
+        <g transform="translate(44 459)">
+          <path d="M0 0H448M0 50H448M0 100H448M0 150H448" stroke="#444"/>
+          <use href="#line" fill="url(#chart)"/>
+          <use href="#line" fill="none" stroke="white" stroke-width="3"/>
+        </g>
+        <text x="44" y="695" font-weight="bold" fill="#ffab37">Upcoming events</text>
+        <text x="44" y="748">Quarterly earnings</text><text x="407" y="748">Oct 16</text>
+      </g>
+    </g>
+  </g>
+</svg>

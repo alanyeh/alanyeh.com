@@ -46,7 +46,8 @@ function build(slug, title, layout, project) {
   if (body.includes('{{')) throw Error('Unresolved content in ' + slug);
   const next = local[local.indexOf(project) + 1];
   const more = project ? `<nav class="more" aria-label="More work">
-    <a href="${escape(links[project.deck || 'deck'])}">Presentation deck ↗</a>
+    ${project.deck === false ? `<a href="${base}">← All work</a>` :
+    `<a href="${escape(links[project.deck || 'deck'])}">Presentation deck ↗</a>`}
     <a href="${next ? base + next.slug + '/' : base}">${escape(project.next || 'All work')} →</a>
   </nav>` : '';
   const dir = home ? 'dist' : 'dist/' + slug;
@@ -61,6 +62,8 @@ function build(slug, title, layout, project) {
   <link rel="icon" href="${asset}images/favicon.png">
   <link rel="apple-touch-icon" href="${asset}images/touch.png">
   <link rel="stylesheet" href="${asset}site.css">
+  ${slug === 'bloomberg' ? `<link rel="stylesheet" href="${asset}overview.css">
+  <script src="${asset}overview.js" defer></script>` : ''}
   <script src="${asset}site.js" defer></script>
 </head>
 <body>

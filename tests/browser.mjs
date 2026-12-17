@@ -34,6 +34,28 @@ try {
         .filter(a => a.origin === location.origin)
         .map(a => a.pathname.split('/').filter(Boolean).join('/')));
       for (const path of paths) assert.ok(routes.includes(path),path);
+      if (slug === 'bloomberg') {
+        const demo = page.locator('#demo');
+        const click = name => demo.getByRole('button', {name, exact:true}).click({timeout:5000});
+        const events = demo.locator('[data-card="events"]');
+        await click('Events');
+        assert.ok(await events.isVisible());
+        await click('Summary');
+        assert.ok(!await events.isVisible());
+        await click('Edit summary');
+        await click('Add Upcoming events');
+        await click('Remove News');
+        await click('Done');
+        assert.ok(await events.isVisible());
+        assert.ok(!await demo.locator('[data-card="news"]').isVisible());
+        await click('News');
+        assert.ok(await demo.locator('[data-card="news"]').isVisible());
+        await click('Financials');
+        assert.ok(await demo.locator('[data-card="financials"]').isVisible());
+        await click('Summary');
+        assert.ok(await events.isVisible());
+        await demo.screenshot({path:'screenshots/demo-' + width + '.png'});
+      }
       if (slug === 'photography') {
         await page.locator('.zoom').first().click();
         await page.waitForSelector('dialog[open]', {timeout:3000});
